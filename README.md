@@ -16,13 +16,13 @@
 
 ## ▶ 바로 하기 (폰·패드·PC)
 
-👉 **https://[계정].github.io/[저장소]/**
+👉 **[https://loverb3.github.io/my-giraffe-drawing/](https://loverb3.github.io/my-giraffe-drawing/)**
 
 ## 📥 받아서 인터넷 없이 하기
 
 ### 컴퓨터 (Windows · Mac)
-1. 이 저장소의 **Releases**에서 `my-giraffe-drawing.html`을 받습니다.
-   (또는 위 파일 목록에서 `my-giraffe-drawing.html` → 오른쪽 위 **Download raw file** 버튼)
+1. 👉 **[my-giraffe-drawing.html 바로 받기](https://github.com/loverb3/my-giraffe-drawing/releases/latest/download/my-giraffe-drawing.html)**
+   (또는 이 저장소의 **Releases**에서 `my-giraffe-drawing.html`을 받습니다.)
 2. 받은 파일을 **더블클릭**하면 브라우저에서 바로 실행됩니다.
 3. 그 뒤로는 인터넷이 없어도 됩니다. USB로 다른 컴퓨터에 옮겨도 됩니다.
 
